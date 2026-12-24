@@ -1,6 +1,6 @@
 class AppUrls {
-  // static const String baseUrl = 'https://api.sciencestories.in';
-  static const String baseUrl = 'http://localhost:5001';
+  static const String baseUrl = 'https://api.sciencestories.in';
+  // static const String baseUrl = 'http://localhost:5001';
 
   // Image upload
   static const String uploadImage = '$baseUrl/api/uploads/image';
